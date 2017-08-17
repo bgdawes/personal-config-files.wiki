@@ -39,4 +39,12 @@ OLD partition list (20161215)
 `loop0 7:0 0 53.4M 0 loop /snap/keepassx-elopio/1`  
 `loop1 7:1 0 74.6M 0 loop /snap/core/641`  
 
-The drive you need to partition is your MAIN drive - NOT the USB drive, in this installation, the drive name appeared as 'sda' | it should always appear as 'sda' - I got screwed on install #2 thinking that it was 'sdb' :[
+The drive you need to partition is your MAIN drive - NOT the USB drive, in this installation, the drive name appeared as 'sda' | it should always appear as 'sda' - I got screwed on install #2 thinking that it was 'sdb' :[  
+
+## Arch Install | STEP 3
+=== Erase all data on drive ===  
+Type the following command making note to enter your main drive:  
+`# gdisk /dev/sda`  
+Press x to enter expert mode. Then press z to zap our drive. Just hit y when prompted about wiping out GPT and blanking out MBR.  
+Reenter the lsblk command again to verify zap. The zapped disk (main drive) should have the largest size.
+
