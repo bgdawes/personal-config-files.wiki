@@ -27,7 +27,7 @@ I don't know what 'CSM Support' means. It was defaulted to Yes so I kept it.
 ## Arch Install | STEP 2
 === Check out existing drive setup ===  
 Run the following 'list drive' command to identify the drive to partition:  
-     # lsblk  
+`# lsblk  
 This was my old setup after my Ubuntu installation:
 OLD partition list (20161215)
 bgdawes@wakonda:~$ lsblk
