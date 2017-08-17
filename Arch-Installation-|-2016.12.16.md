@@ -27,17 +27,16 @@ I don't know what 'CSM Support' means. It was defaulted to Yes so I kept it.
 ## Arch Install | STEP 2
 === Check out existing drive setup ===  
 Run the following 'list drive' command to identify the drive to partition:  
-`# lsblk  `
-This was my old setup after my Ubuntu installation:
-OLD partition list (20161215)
-bgdawes@wakonda:~$ lsblk
-NAME MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
-sda 8:0 0 167.7G 0 disk
-├─sda1 8:1 0 512M 0 part /boot/efi
-├─sda2 8:2 0 159.3G 0 part /
-└─sda3 8:3 0 7.9G 0 part [SWAP]
-loop0 7:0 0 53.4M 0 loop /snap/keepassx-elopio/1
-loop1 7:1 0 74.6M 0 loop /snap/core/641
-The drive you need to partition is your MAIN drive - NOT the USB drive, in this installation,
-the drive name appeared as 'sda' | it should always appear as 'sda' - I got screwed on install
-#2 thinking that it was 'sdb' :[
+`# lsblk  `  
+This was my old setup after my Ubuntu installation:  
+OLD partition list (20161215)  
+`bgdawes@wakonda:~$ lsblk`  
+`NAME MAJ:MIN RM SIZE RO TYPE MOUNTPOINT`  
+`sda 8:0 0 167.7G 0 disk`  
+`├─sda1 8:1 0 512M 0 part /boot/efi`  
+`├─sda2 8:2 0 159.3G 0 part /`  
+`└─sda3 8:3 0 7.9G 0 part [SWAP]`  
+`loop0 7:0 0 53.4M 0 loop /snap/keepassx-elopio/1`  
+`loop1 7:1 0 74.6M 0 loop /snap/core/641`  
+
+The drive you need to partition is your MAIN drive - NOT the USB drive, in this installation, the drive name appeared as 'sda' | it should always appear as 'sda' - I got screwed on install #2 thinking that it was 'sdb' :[
