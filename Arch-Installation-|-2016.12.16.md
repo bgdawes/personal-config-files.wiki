@@ -48,3 +48,51 @@ Type the following command making note to enter your main drive:
 Press x to enter expert mode. Then press z to zap our drive. Just hit y when prompted about wiping out GPT and blanking out MBR.  
 Reenter the lsblk command again to verify zap. The zapped disk (main drive) should have the largest size.
 
+## Arch Install | STEP 4
+=== Create drive partitions ===  
+Enter the following command:  
+`# cgdisk`  
+Enter the device filename of your main drive by typing the name of the main drive you identified above:  
+/dev/sda  
+
+A screen appears that should list the main drive showing the partition number, partition size, partition type, and partition name. If you see list of partitions, delete all those first.  
+
+=== Create boot partition ===  
+Hit New from the options at the bottom.  
+Hit enter to select the default option for the first sector.  
+Select partition size - Arch wiki recommends 200-300 MB for the boot size. Make it 1024MiB just to be safe. Hit enter.  
+Set GUID to EF00. Hit enter.  
+Set name to 'boot'. Hit enter.  
+Now you should see the new partition in the partitions list with a partition type of EFI System and a partition name of boot. You will also notice there is 1007KB above the created partition. That is the MBR. Don’t worry about that and just leave it there.  
+
+*** NOOB MISTAKE - arrow down to select free space before creating another partition, otherwise you won't be able to use the rest of the disk space  
+
+=== Create swap partition ===  
+Hit New again from the options at the bottom of partition list.  
+Hit enter to select the default option for the first sector.  
+Since you ur a n00b, make your swap size 1.5 times the size of your RAM. Since the laptop we're using on this install has 8GB of RAM make the partition size 12GiB. Hit enter.  
+Set GUID to 8200. Hit enter.  
+Set name to swap. Hit enter.  
+Now you should see the new partition in the partitions list with a partition type of Linux swap and a partition name of swap.  
+
+=== Create root partition ===  
+Hit New again from the options at the bottom of partition list.  
+Hit enter to select the default option for the first sector.  
+Hit enter again to use the remainder of the disk.  
+Hit enter for the GUID to select default.  
+Set name of the partition to root.  
+
+=== Write partitions ===  
+Hit Write at the bottom of the partitions list to write the changes to the disk. Type yes to confirm the write command. Now we are done partitioning the disk. Hit Quit to exit cgdisk.  
+
+Confirm the new partition list by typing the following command:  
+`# lsblk`  
+You should see something like:  
+
+`NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT`  
+`sda      8:0    0  477G  0 disk`  
+`├─sda1   8:1    0    1G  0 part /boot`  
+`├─sda2   8:2    0   12G  0 part [SWAP]`  
+`└─sda3   8:3    0  430G  0 part /`  
+
+Look at the size to identify the partition for formatting; mountpoints won't be populated until the disk is formatted.  
