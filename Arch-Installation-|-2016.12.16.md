@@ -96,3 +96,20 @@ You should see something like:
 `└─sda3   8:3    0  430G  0 part /`  
 
 Look at the size to identify the partition for formatting; mountpoints won't be populated until the disk is formatted.  
+
+## Arch Install | STEP 5  
+=== Format and enable partitions ===  
+Format the boot partition as FAT32:  
+`# mkfs.fat -F32 /dev/sda1`  
+
+Enable the swap partition:  
+`# mkswap /dev/sda2`  
+`# swapon /dev/sda2`  
+  
+Format root partition as ext4:  
+`# mkfs.ext4 /dev/sda3`  
+*** Wait for command to complete  
+  
+Confirm formatting and swap mountpoint by typing the following command:  
+`# lsblk`  
+
