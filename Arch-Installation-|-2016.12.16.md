@@ -122,7 +122,7 @@ Ethernet devices should begin with the letter 'E' and wireless devices should be
 *** If not hard-wired; jot down device that starts with 'w' (in this case it's 'wlp3s0')  
   
 Type the following command to connect to a wireless access point:  
-# wifi-menu -o wlp3s0  
+`# wifi-menu -o wlp3s0  `
   
 The system will scan for available networks and provide a menu to select a network. Select the appropriate network, use the default name for the new profile (automatically populated), and enter network password when prompted.  
   
