@@ -205,7 +205,7 @@ Set password for root by typing the following command:
 `# passwd`  
   
 Add a new user with username bgdawes by typing the following command:  
-`# useradd -m -g users -G wheel,storage,power -s /bin/bash bgdawes`  
+`# useradd -m -g users -G wheel -s /bin/bash bgdawes`  
   
 Set password for bgdawes by typing the following command:  
 `# passwd bgdawes`  
