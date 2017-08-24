@@ -112,4 +112,25 @@ Format root partition as ext4:
   
 Confirm formatting and swap mountpoint by typing the following command:  
 `# lsblk`  
-
+  
+## Arch Install | STEP 6  
+=== Connect to interweb ===  
+Connect to internet:  
+Type the following command below to view devices  
+`# ip link`  
+Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'  
+*** If not hard-wired; jot down device that starts with 'w' (in this case it's 'wlp3s0')  
+  
+Type the following command to connect to a wireless access point:  
+# wifi-menu -o wlp3s0  
+  
+The system will scan for available networks and provide a menu to select a network. Select the appropriate network, use the default name for the new profile (automatically populated), and enter network password when prompted.  
+  
+Ping google to verify connection:  
+`# ping -c 3 google.com`  
+  
+Verify a configuration file was created by typing the following command:  
+`# ls /etc/netctl`  
+  
+You should 'hopefully' see a file called 'wlp3s0-KA_NET'; you can look at the file by typing the following command:  
+`# nano /etc/netctl/wlp3s0-KA_NET`  
