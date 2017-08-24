@@ -145,3 +145,19 @@ Mount the root partition by typing the following commands:
 Mount the boot partition by typing the following commands:  
 `# mkdir /mnt/boot`  
 `# mount /dev/sda1 /mnt/boot`  
+
+## Arch Install | STEP 8  
+=== Install Arch Linux! ===  
+Type the following command to install base packages:  
+`# pacstrap -i /mnt base base-devel`  
+Just hit enter/yes for all the prompts that come up. Wait for Arch to finish installing the base and base-devel packages.  
+  
+Generate the genfstab file by typing the following command:  
+`# genfstab -U /mnt >> /mnt/etc/fstab`
+  
+Copy the config files in the /etc/netctl to the new system in /mnt  
+`# cp /etc/netctl/wlp3s0-KA_NET /mnt/etc/netctl`  
+  
+chroot to the newly installed system:  
+`# arch-chroot /mnt /bin/bash`  
+The command line prefix should change from 'root@archiso ~ #' to [root@archiso /]#  
