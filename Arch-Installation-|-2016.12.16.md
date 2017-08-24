@@ -161,3 +161,74 @@ Copy the config files in the /etc/netctl to the new system in /mnt
 chroot to the newly installed system:  
 `# arch-chroot /mnt /bin/bash`  
 The command line prefix should change from 'root@archiso ~ #' to [root@archiso /]#  
+
+## Arch Install | STEP 9  
+=== Configure regional settings ===  
+Edit Locale file by typing the following command:  
+`# nano /etc/locale.gen`  
+Uncomment en_US UTF-8 [remove the hashtag '#']  
+Save file [Ctrl+O]; hit enter after [Ctrl+O]  
+Exit Nano [Ctrl+X]  
+  
+Type the following commands:  
+`# locale-gen`  
+`# echo 'LANG=en_US.UTF-8' > /etc/locale.conf`  
+`# export LANG=en_US.UTF-8`  
+  
+List time zones by typing the following command:  
+`# ls /usr/share/zoneinfo/`  
+  
+Set time zone by typing the following command:  
+`# ln -s /usr/share/zoneinfo/America/Chicago /etc/localtime`  
+  
+It is recommended to adjust the time skew, and set the time standard to UTC. To do this, type the following command:  
+`# hwclock --systohc --utc`  
+
+## Arch Install | STEP 10  
+=== Final configurations ===  
+Generate the initramfs image by typing the following command:  
+`# mkinitcpio -p linux`  
+  
+Set the hostname by typing the following command:  
+`# echo 'wakonda' > /etc/hostname`  
+  
+If installing on a wireless connection, install iw, wpa_supplicant, and (for wifi-menu) dialog by typing the following command:  
+`# pacman -S iw wpa_supplicant dialog wpa_actiond`  
+  
+Enable wireless connection by typing the following command:  
+`# systemctl enable netctl-auto@wlp3s0.service`  
+  
+Double check pacman.conf to make sure core, extra, and community repo’s are not commented out:  
+`# nano /etc/pacman.conf`  
+  
+Set password for root by typing the following command:  
+`# passwd`  
+  
+Add a new user with username bgdawes by typing the following command:  
+`# useradd -m -g users -G wheel,storage,power -s /bin/bash bgdawes`  
+  
+Set password for bgdawes by typing the following command:  
+`# passwd bgdawes`  
+  
+Add the new user to sudoers by typing the following commands:  
+`EDITOR=nano visudo`  
+Uncomment `# %wheel ALL=(ALL) ALL`  
+Save file [Ctrl+O]; hit enter after [Ctrl+O]; Exit Nano [Ctrl+X]  
+  
+Install the boot loader by typing the following command:  
+`# bootctl install`  
+  
+Create a boot entry /boot/loader/entries/arch.conf by typing the following command:  
+`# nano /boot/loader/entries/arch.conf`  
+  
+Enter the following data for the file and then save the file:  
+`title Arch Linux`  
+`linux /vmlinuz-linux`  
+`initrd  /initramfs-linux.img`  
+`options root=/dev/sda3 rw`  
+  
+Save file [Ctrl+O]; hit enter after [Ctrl+O]  
+Exit Nano [Ctrl+X]  
+  
+Type 'exit', remove USB drive, and then type 'reboot'.  
+
