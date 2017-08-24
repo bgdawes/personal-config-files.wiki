@@ -134,3 +134,14 @@ Verify a configuration file was created by typing the following command:
   
 You should 'hopefully' see a file called 'wlp3s0-KA_NET'; you can look at the file by typing the following command:  
 `# nano /etc/netctl/wlp3s0-KA_NET`  
+
+## Arch Install | STEP 7
+=== Mount partitions ===  
+Mount the root partition by typing the following commands:  
+`# mkdir /mnt`  
+*** received error: cannot create directory /mnt: file exists  
+`# mount /dev/sda3 /mnt`  
+  
+Mount the boot partition by typing the following commands:  
+`# mkdir /mnt/boot`  
+`# mount /dev/sda1 /mnt/boot`  
