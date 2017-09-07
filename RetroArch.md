@@ -13,7 +13,7 @@ To use cores from the Online Updater, edit these lines:
 
 `~/.config/retroarch/retroarch.cfg`  
 `libretro_directory = "~/.config/retroarch/cores"`  
-`libretro_info_path = "~/.config/retroarch/cores/info"`
+`libretro_info_path = "~/.config/retroarch/cores/info"`  
 `menu_show_core_updater = "true"`
 
 ## UI Navigation  
