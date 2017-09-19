@@ -73,9 +73,6 @@ Hit enter to select the default option for the first sector.
 <https://www.howtogeek.com/196238/how-big-should-your-page-file-or-swap-partition-be/>  
 <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Installation_Guide/s2-diskpartrecommend-ppc.html#id4394007>  
 For 16GiB of RAM, use 18GiB for swap just to be safe.
-
-_Since you ur a n00b, make your swap size 1.5 times the size of your RAM. Since the laptop we're using on this install has 8GB of RAM make the partition size 12GiB. Hit enter.  _
-
 Set GUID to 8200. Hit enter.  
 Set name to swap. Hit enter.  
 Now you should see the new partition in the partitions list with a partition type of Linux swap and a partition name of swap.  
