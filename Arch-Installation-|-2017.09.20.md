@@ -1,7 +1,7 @@
 # Arch Linux Install - PC Build
 
 ## Boot archiso from USB
-Two different options were available. Select the option that specifies 'Partition 1 UEFI'. 
+Two different options were available with this release. Select the option that specifies 'Partition 1 UEFI'. 
 
 ## Verify boot mode
 Verify UEFI boot mode  
