@@ -5,7 +5,7 @@ Two different options were available. Select option that specifies 'Partition 1 
 
 ## Verify boot mode
 Verify UEFI boot mode
-'# ls /sys/firmware/efi/efivars'
+`# ls /sys/firmware/efi/efivars`
 The directory should exist and return a bunch of files
 
 ## Establish an innernette connection
