@@ -1,18 +1,18 @@
 # Arch Linux Install - PC Build
 
 ## Boot archiso from USB
-Two different options were available. Select option that specifies 'Partition 1 UEFI'. 
+Two different options were available. Select the option that specifies 'Partition 1 UEFI'. 
 
 ## Verify boot mode
-Verify UEFI boot mode
-`# ls /sys/firmware/efi/efivars`
-The directory should exist and return a bunch of files
+Verify UEFI boot mode  
+`# ls /sys/firmware/efi/efivars`  
+The directory should exist and return a bunch of files  
 
 ## Establish an innernette connection
-View devices
-# ip link
-Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'
-*** If not hard-wired; jot down device that starts with 'w' (in this case it's 'wlp2s0')
+View devices  
+`# ip link`  
+Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'  
+*** If not hard-wired; jot down device that starts with 'w' (in this case it's 'wlp2s0')  
 Type the following command to connect to a wireless access point:
 # wifi-menu -o wlp2s0
 The system will scan for available networks and provide a menu to  select a network. Select the appropriate network, use the default name  for the new profile (automatically populated), and enter network  password when prompted.
