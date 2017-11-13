@@ -22,31 +22,19 @@ Ping google to verify connection:
 ## Update the system clock  
 `# timedatectl set-ntp true`  
 
-## Check out existing drive setup  
+## View existing drive setup  
 `# lsblk`  
-sda - SSD 240 GB | this is where I want root and home  
-sdb - SSD 480 GB | this is where I want storage  
+sda - SSD 240 GB | System drive [pc build setup]  
+sdb - SSD 480 GB | Storage drive [pc build setup]  
 
-Step 6
-# cgdisk
-Enter device filename: sda
-Received error - trying zap (thought I could skip this step, maybe not)
-=== Erase all data on drive ===
-Type the following command making note to enter your main drive:
-# gdisk /dev/sda
-Press x to enter expert mode. Then press z to zap our drive. Just hit y when prompted about wiping out GPT and blanking out MBR.
-Do the same for 2nd SSD now
-Type the following command making note to enter your 2nd drive:
-# gdisk /dev/sda
-Press x to enter expert mode. Then press z to zap our drive. Just hit y when prompted about wiping out GPT and blanking out MBR.
+## Zap and partition drives  
+`# gdisk /dev/sda`  
+Press x to enter expert mode. Then press z to zap our drive. Just hit y when prompted about wiping out GPT and blanking out MBR.  
+Repeat steps above for additional drives.  
 
-=== Create drive partitions ===
- Enter the following command:
- # cgdisk
- Enter the device filename of your main drive by typing the name of the main drive you identified above:
- /dev/sda
-
-You'll hit a warning screen - just hit a key to proceed. 
+## Create drive partitions  
+Enter the following command:  
+`# cgdisk`  
 
 === Create boot partition ===
  Hit New from the options at the bottom.
