@@ -13,11 +13,11 @@ View devices
 `# ip link`  
 Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'  
 *** If not hard-wired; jot down device that starts with 'w' (in this case it's 'wlp2s0')  
-Type the following command to connect to a wireless access point:
-`# wifi-menu -o wlp2s0`
-The system will scan for available networks and provide a menu to  select a network. Select the appropriate network, use the default name  for the new profile (automatically populated), and enter network  password when prompted.
-Ping google to verify connection:
-`# ping -c 3 google.com`
+Type the following command to connect to a wireless access point:  
+`# wifi-menu -o wlp2s0`  
+The system will scan for available networks and provide a menu to  select a network. Select the appropriate network, use the default name  for the new profile (automatically populated), and enter network  password when prompted.  
+Ping google to verify connection:  
+`# ping -c 3 google.com`  
 
 ## Arch Install | STEP 4
 === Create drive partitions ===  
