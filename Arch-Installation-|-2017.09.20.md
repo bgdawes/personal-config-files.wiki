@@ -29,24 +29,28 @@ sdb - SSD 480 GB | Storage drive [pc build setup]
 
 ## Zap and partition drives  
 `# gdisk /dev/sda`  
-Press x to enter expert mode. Then press z to zap our drive. Just hit y when prompted about wiping out GPT and blanking out MBR.  
+Press x to enter expert mode. Then press z to zap the drive. Hit y when prompted about wiping out GPT and blanking out MBR.  
 Repeat steps above for additional drives.  
 
 ## Create drive partitions  
 Enter the following command:  
 `# cgdisk`  
-
-=== Create boot partition ===
- Hit New from the options at the bottom.
- Hit enter to select the default option for the first sector.
- Select partition size - Arch wiki recommends 200-300 MB for the boot size. Make it 512MiB just to be safe. Hit enter.
- Set GUID to EF00. Hit enter.
- Set name to 'boot'. Hit enter.
- Now you should see the new partition in the partitions list with a  partition type of EFI System and a partition name of boot. You will also  notice there is 1007KB above the created partition. That is the MBR.  Don?t worry about that and just leave it there.
-*** NOOB MISTAKE - arrow down to select free space before creating  another partition, otherwise you won't be able to use the rest of the  disk space
-=== Create swap partition ===
- Hit New again from the options at the bottom of partition list.
- Hit enter to select the default option for the first sector.
+You may be asked to enter the device name of the drive:
+`/dev/sda`
+You then may hit a warning screen - just hit a key to proceed.  
+  
+=== Create boot partition ===  
+ Hit New from the options at the bottom.  
+ Hit enter to select the default option for the first sector.  
+ Select partition size - Arch wiki recommends 200-300 MB for the boot size. Make it 512MiB just to be safe. Hit enter.  
+ Set GUID to EF00. Hit enter.  
+ Set name to 'boot'. Hit enter.  
+ Now you should see the new partition in the partitions list with a  partition type of EFI System and a partition name of boot. You will also  notice there is 1007KB above the created partition. That is the MBR.  Don?t worry about that and just leave it there.  
+*** NOOB MISTAKE - arrow down to select free space before creating  another partition, otherwise you won't be able to use the rest of the  disk space  
+  
+=== Create swap partition ===  
+ Hit New again from the options at the bottom of partition list.  
+ Hit enter to select the default option for the first sector.  
  https://www.howtogeek.com/196238/how-big-should-your-page-file-or-swap-partition-be/
  https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Installation_Guide/s2-diskpartrecommend-ppc.html#id4394007
  For 16GiB of RAM, use 18GiB for swap just to be safe.
