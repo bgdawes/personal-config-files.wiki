@@ -40,32 +40,34 @@ You may be asked to enter the device name of the drive:
 You then may hit a warning screen - just hit a key to proceed.  
   
 === Create boot partition ===  
- Hit New from the options at the bottom.  
- Hit enter to select the default option for the first sector.  
- Select partition size - Arch wiki recommends 200-300 MB for the boot size. Make it 512MiB just to be safe. Hit enter.  
- Set GUID to EF00. Hit enter.  
- Set name to 'boot'. Hit enter.  
- Now you should see the new partition in the partitions list with a  partition type of EFI System and a partition name of boot. You will also  notice there is 1007KB above the created partition. That is the MBR.  Don?t worry about that and just leave it there.  
+Hit New from the options at the bottom.  
+Hit enter to select the default option for the first sector.  
+Select partition size - Arch wiki recommends 200-300 MB for the boot size. Make it 512MiB just to be safe. Hit enter.  
+Set GUID to EF00. Hit enter.  
+Set name to 'boot'. Hit enter.  
+Now you should see the new partition in the partitions list with a  partition type of EFI System and a partition name of boot. You will also  notice there is 1007KB above the created partition. That is the MBR.  Don?t worry about that and just leave it there.  
 *** NOOB MISTAKE - arrow down to select free space before creating  another partition, otherwise you won't be able to use the rest of the  disk space  
   
 === Create swap partition ===  
- Hit New again from the options at the bottom of partition list.  
- Hit enter to select the default option for the first sector.  
- https://www.howtogeek.com/196238/how-big-should-your-page-file-or-swap-partition-be/
- https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Installation_Guide/s2-diskpartrecommend-ppc.html#id4394007
- For 16GiB of RAM, use 18GiB for swap just to be safe.
- Set GUID to 8200. Hit enter.
- Set name to swap. Hit enter.
- Now you should see the new partition in the partitions list with a partition type of Linux swap and a partition name of swap.
-=== Create root partition ===
- Hit New again from the options at the bottom of partition list.
- Hit enter to select the default option for the first sector.
- Hit enter again to use the remainder of the disk.
- Hit enter for the GUID to select default.
- Set name of the partition to root.
-=== Write partitions ===
- Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done  partitioning the disk. Hit Quit to exit cgdisk.
-
+Hit New again from the options at the bottom of partition list.  
+Hit enter to select the default option for the first sector.  
+Assign swap space, for RAM between 8GB – 64GB the rule of thumb is to use 1.5 times the amount of RAM for swap space (references below); however, for this desktop installation, I only used 18 GB for SWAP as I don't expect to hibernate often  
+https://www.howtogeek.com/196238/how-big-should-your-page-file-or-swap-partition-be/  
+https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Installation_Guide/s2-diskpartrecommend-ppc.html#id4394007  
+Set GUID to 8200. Hit enter.  
+Set name to swap. Hit enter.  
+Now you should see the new partition in the partitions list with a partition type of Linux swap and a partition name of swap.  
+  
+=== Create root partition ===  
+Hit New again from the options at the bottom of partition list.  
+Hit enter to select the default option for the first sector.  
+Hit enter again to use the remainder of the disk.  
+Hit enter for the GUID to select default.  
+Set name of the partition to root.  
+  
+=== Write partitions ===  
+Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done  partitioning the disk. Hit Quit to exit cgdisk.  
+  
  Enter the following command:
  # cgdisk
  Enter the device filename of your 2nd drive by typing the name of the main drive you identified above:
