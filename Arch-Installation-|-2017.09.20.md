@@ -32,7 +32,7 @@ sdb - SSD 480 GB | Storage drive [pc build setup]
 Press x to enter expert mode. Then press z to zap the drive. Hit y when prompted about wiping out GPT and blanking out MBR.  
 Repeat steps above for additional drives.  
 
-## Create drive partitions  
+## Create primary drive partitions  
 Enter the following command:  
 `# cgdisk`  
 You may be asked to enter the device name of the drive:
@@ -66,21 +66,23 @@ Hit enter for the GUID to select default.
 Set name of the partition to root.  
   
 === Write partitions ===  
+Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done partitioning the disk. Hit Quit to exit cgdisk.  
+
+
+### Create partitions for additional drives
+Enter the following command:  
+`# cgdisk`  
+Enter the device filename of your 2nd drive by typing the name of the main drive you identified above:  
+/dev/sdb  
+=== Create storage partition ===  
+Hit New again from the options at the bottom of partition list.  
+Hit enter to select the default option for the first sector.  
+Hit enter again to use the remainder of the disk.  
+Hit enter for the GUID to select default.  
+Set name of the partition to storage.  
+=== Write partitions ===  
 Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done  partitioning the disk. Hit Quit to exit cgdisk.  
   
- Enter the following command:
- # cgdisk
- Enter the device filename of your 2nd drive by typing the name of the main drive you identified above:
- /dev/sdb
- === Create storage partition ===
- Hit New again from the options at the bottom of partition list.
- Hit enter to select the default option for the first sector.
- Hit enter again to use the remainder of the disk.
- Hit enter for the GUID to select default.
- Set name of the partition to storage.
-=== Write partitions ===
- Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done  partitioning the disk. Hit Quit to exit cgdisk.
- 
  Step 7
  === Format and enable partitions ===
  Format the boot partition as FAT32:
