@@ -135,22 +135,22 @@ Mount storage partition by typing the following commands:
 `# mkdir /mnt/storage`  
 `# mount /dev/sdb1 /mnt/storage`  
 
-***Note: I temporarily have the additional drive mounted here. Later, I edited the fstab file to mount the additional drive as displayed below (from current fstab file):
-`#`
-`# /etc/fstab: static file system information`
-`#`
-`# <file system>	<dir>	<type>	<options>	<dump>	<pass>`
+***Note: I temporarily have the additional drive mounted here. Later, I edited the fstab file to mount the additional drive as displayed below (from current fstab file):  
+`#`  
+`# /etc/fstab: static file system information`  
+`#`  
+`# <file system>	<dir>	<type>	<options>	<dump>	<pass>`  
 `# /dev/sda3
-UUID=6a5b8ffa-d065-4cd4-9a5a-5a6258829c2c	/         	ext4      	rw,relatime,data=ordered	0 1`
+UUID=6a5b8ffa-d065-4cd4-9a5a-5a6258829c2c	/         	ext4      	rw,relatime,data=ordered	0 1`  
+  
+`# /dev/sda1`  
+`UUID=229C-9EC2      	/boot     	vfat      	rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro	0 2`  
+  
+`# /dev/sdb1`  
+`UUID=e074688a-5173-4f7c-814f-2e86b2589ea8	/home/bgdawes/storage  	ext4      	rw,relatime,data=ordered	0 2`  
 
-`# /dev/sda1`
-`UUID=229C-9EC2      	/boot     	vfat      	rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro	0 2`
-
-`# /dev/sdb1`
-`UUID=e074688a-5173-4f7c-814f-2e86b2589ea8	/home/bgdawes/storage  	ext4      	rw,relatime,data=ordered	0 2`
-
-`# /dev/sda2`
-`UUID=2cff430b-b3e6-4718-85c3-673cecf0c9e4	none      	swap      	defaults  	0 0`
+`# /dev/sda2`  
+`UUID=2cff430b-b3e6-4718-85c3-673cecf0c9e4	none      	swap      	defaults  	0 0`  
 
 ## Install Arch Linux! ===  
 Type the following command to install base packages:  
