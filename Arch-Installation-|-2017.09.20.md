@@ -35,8 +35,8 @@ Repeat steps above for additional drives.
 ## Create primary drive partitions  
 Enter the following command:  
 `# cgdisk`  
-You may be asked to enter the device name of the drive:
-`/dev/sda`
+You may be asked to enter the device name of the drive:  
+`/dev/sda`  
 You then may hit a warning screen - just hit a key to proceed.  
   
 === Create boot partition ===  
@@ -69,11 +69,11 @@ Set name of the partition to root.
 Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done partitioning the disk. Hit Quit to exit cgdisk.  
 
 
-### Create partitions for additional drives
+### Create partitions for additional drives  
 Enter the following command:  
 `# cgdisk`  
 Enter the device filename of your 2nd drive by typing the name of the main drive you identified above:  
-/dev/sdb  
+`/dev/sdb`  
 === Create storage partition ===  
 Hit New again from the options at the bottom of partition list.  
 Hit enter to select the default option for the first sector.  
@@ -83,20 +83,19 @@ Set name of the partition to storage.
 === Write partitions ===  
 Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done  partitioning the disk. Hit Quit to exit cgdisk.  
   
- Step 7
- === Format and enable partitions ===
- Format the boot partition as FAT32:
- # mkfs.fat -F32 /dev/sda1
-Enable the swap partition:
- # mkswap /dev/sda2
- # swapon /dev/sda2
-Format root partition as ext4:
- # mkfs.ext4 /dev/sda3
- *** Wait for command to complete
-Confirm formatting and swap mountpoint by typing the following command:
- # lsblk
-Format 2nd drive partition as ext4:
- # mkfs.ext4 /dev/sdb1
+## Format and enable partitions  
+Format the boot partition as FAT32:  
+`# mkfs.fat -F32 /dev/sda1`  
+Enable the swap partition:  
+`# mkswap /dev/sda2`  
+`# swapon /dev/sda2`  
+Format root partition as ext4:  
+`# mkfs.ext4 /dev/sda3`  
+*** Wait for command to complete  
+Confirm formatting and swap mountpoint by typing the following command:  
+`# lsblk`  
+Format 2nd drive partition as ext4:  
+`# mkfs.ext4 /dev/sdb1`  
  
  Step 8
  Verify a configuration file was created by typing the following command:
