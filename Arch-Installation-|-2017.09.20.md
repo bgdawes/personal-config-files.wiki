@@ -135,7 +135,7 @@ Mount storage partition by typing the following commands:
 `# mkdir /mnt/storage`  
 `# mount /dev/sdb1 /mnt/storage`  
 
-***Note: I temporarily have the additional drive mounted here. Later, I edited the fstab file to mount the additional drive as displayed below (from current fstab file):  
+***Note: I temporarily have the additional drive mounted at `/mnt/storage`. Later, I edited the fstab file to mount the additional drive as displayed below (from current fstab file):  
 `#`  
 `# /etc/fstab: static file system information`  
 `#`  
