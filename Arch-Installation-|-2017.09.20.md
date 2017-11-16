@@ -96,31 +96,44 @@ Confirm formatting and swap mountpoint by typing the following command:
 `# lsblk`  
 Format 2nd drive partition as ext4:  
 `# mkfs.ext4 /dev/sdb1`  
- 
- Step 8
- Verify a configuration file was created by typing the following command:
- # ls /etc/netctl
-You should 'hopefully' see a file called 'wlp2s0-KA_NET'; you can look at the file by typing the following command:
- # nano /etc/netctl/wlp2s0-KA_NET
 
-Step 9 
-=== Mount partitions ===
- Mount the root partition by typing the following commands:
- # mkdir /mnt
- *** received error: cannot create directory /mnt: file exists
- Mount root
- # mount /dev/sda3 /mnt
- 
-Mount the boot partition by typing the following commands:
- # mkdir /mnt/boot
- # mount /dev/sda1 /mnt/boot
- 
- Mount storage partition by typing the following commands:
- # mkdir /mnt/storage
- # mount /dev/sdb1 /mnt/storage
- 
- Step 10
- === Install Arch Linux! ===
+## Connect to the Innernette  
+Type the following command below to view devices  
+`# ip link`  
+Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'  
+*** If not hard-wired; jot down device that starts with 'w'; wireless devices will usually follow a naming convention of 'wlp#s0'  
+  
+Type the following command to connect to a wireless access point:  
+`# wifi-menu -o wlp#s0`  
+  
+The system will scan for available networks and provide a menu to select a network. Select the appropriate network, use the default name for the new profile (automatically populated), and enter network password when prompted.  
+  
+Ping google to verify connection:  
+`# ping -c 3 google.com`  
+  
+Verify a configuration file was created by typing the following command:  
+`# ls /etc/netctl`  
+  
+You should 'hopefully' see a file called 'wlp#s0-WIFINETWORKNAME'; you can look at the file by typing the following command:  
+`# nano /etc/netctl/wlp#s0-WIFINETWORKNAME` 
+
+## Mount partitions  
+Mount the root partition by typing the following commands:  
+`# mkdir /mnt`  
+*** received error: cannot create directory /mnt: file exists  
+
+Mount root  
+`# mount /dev/sda3 /mnt`  
+
+Mount the boot partition by typing the following commands:  
+`# mkdir /mnt/boot`  
+`# mount /dev/sda1 /mnt/boot`  
+
+Mount storage partition by typing the following commands:  
+`# mkdir /mnt/storage`  
+`# mount /dev/sdb1 /mnt/storage`  
+
+## Install Arch Linux! ===
  Type the following command to install base packages:
  # pacstrap -i /mnt base base-devel
  Just hit enter/yes for all the prompts that come up. Wait for Arch to finish installing the base and base-devel packages.
