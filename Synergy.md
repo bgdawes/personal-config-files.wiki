@@ -26,3 +26,6 @@ Add this to the end of the client file /etc/lightdm/lightdm.conf
   
 `[SeatDefaults]`  
 `greeter-setup-script=/usr/bin/synergyc wakonda`  
+
+
+https://help.ubuntu.com/community/SynergyHowto
