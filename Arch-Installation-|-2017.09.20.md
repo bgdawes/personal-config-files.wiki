@@ -37,9 +37,9 @@ Enter the following command:
 `# cgdisk`  
 You may be asked to enter the device name of the drive:  
 `/dev/sda`  
-You then may hit a warning screen - just hit a key to proceed.  
-  
-=== Create boot partition ===  
+You then may hit a warning screen - just hit a key to proceed.
+
+### Create boot partition
 Hit New from the options at the bottom.  
 Hit enter to select the default option for the first sector.  
 Select partition size - Arch wiki recommends 200-300 MB for the boot size. Make it 512MiB just to be safe. Hit enter.  
@@ -47,8 +47,8 @@ Set GUID to EF00. Hit enter.
 Set name to 'boot'. Hit enter.  
 Now you should see the new partition in the partitions list with a  partition type of EFI System and a partition name of boot. You will also  notice there is 1007KB above the created partition. That is the MBR.  Don?t worry about that and just leave it there.  
 *** NOOB MISTAKE - arrow down to select free space before creating  another partition, otherwise you won't be able to use the rest of the  disk space  
-  
-=== Create swap partition ===  
+
+### Create swap partition
 Hit New again from the options at the bottom of partition list.  
 Hit enter to select the default option for the first sector.  
 Assign swap space, for RAM between 8GB – 64GB the rule of thumb is to use 1.5 times the amount of RAM for swap space (references below); however, for this desktop installation, I only used 18 GB for SWAP as I don't expect to hibernate often  
@@ -58,31 +58,30 @@ Set GUID to 8200. Hit enter.
 Set name to swap. Hit enter.  
 Now you should see the new partition in the partitions list with a partition type of Linux swap and a partition name of swap.  
   
-=== Create root partition ===  
+### Create root partition
 Hit New again from the options at the bottom of partition list.  
 Hit enter to select the default option for the first sector.  
 Hit enter again to use the remainder of the disk.  
 Hit enter for the GUID to select default.  
 Set name of the partition to root.  
-  
-=== Write partitions ===  
+
+### Write partitions
 Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done partitioning the disk. Hit Quit to exit cgdisk.  
-
-
+___
 ### Create partitions for additional drives  
 Enter the following command:  
 `# cgdisk`  
 Enter the device filename of your 2nd drive by typing the name of the main drive you identified above:  
 `/dev/sdb`  
 
-=== Create storage partition ===  
+### Create storage partition
 Hit New again from the options at the bottom of partition list.  
 Hit enter to select the default option for the first sector.  
 Hit enter again to use the remainder of the disk.  
 Hit enter for the GUID to select default.  
 Set name of the partition to storage.  
 
-=== Write partitions ===  
+### Write partitions
 Hit Write at the bottom of the partitions list to write the changes to  the disk. Type yes to confirm the write command. Now we are done  partitioning the disk. Hit Quit to exit cgdisk.  
   
 ## Format and enable partitions  
@@ -152,20 +151,19 @@ UUID=6a5b8ffa-d065-4cd4-9a5a-5a6258829c2c	/         	ext4      	rw,relatime,data
 `# /dev/sda2`  
 `UUID=2cff430b-b3e6-4718-85c3-673cecf0c9e4	none      	swap      	defaults  	0 0`  
 
-## Install Arch Linux! ===  
+## Install Arch Linux!
 Type the following command to install base packages:  
 `# pacstrap -i /mnt base base-devel`  
 Just hit enter/yes for all the prompts that come up. Wait for Arch to finish installing the base and base-devel packages.  
 Generate the genfstab file by typing the following command:  
 `# genfstab -U /mnt >> /mnt/etc/fstab`  
 Copy the config files in the /etc/netctl to the new system in /mnt  
-`# cp /etc/netctl/wlp2s0-KA_NET /mnt/etc/netctl`  
+`# cp /etc/netctl/wlp#s0-WIFINETWORKNAME /mnt/etc/netctl`  
 chroot to the newly installed system:  
 `# arch-chroot /mnt /bin/bash`  
 The command line prefix should change from 'root@archiso ~ #' to [root@archiso /]#  
 
-Step 11  
-=== Configure regional settings ===  
+## Configure regional settings
 Edit Locale file by typing the following command:  
 `# nano /etc/locale.gen`  
 Uncomment en_US.UTF-8 UTF-8 [remove the hashtag '#']  
@@ -183,16 +181,15 @@ Got error message - failed to create symbolic link ?/etc/localtime?: file exists
 It is recommended to adjust the time skew, and set the time standard to UTC. To do this, type the following command:  
 `# hwclock --systohc --utc`  
  
-Step 12  
-=== Final configurations ===  
+## Final configurations
 Generate the initramfs image by typing the following command:  
 `# mkinitcpio -p linux`  
 Set the hostname by typing the following command:  
-`# echo 'wakonda' > /etc/hostname`  
+`# echo 'symphonic' > /etc/hostname`  
 If installing on a wireless connection, install iw, wpa_supplicant, and (for wifi-menu) dialog by typing the following command:  
 `# pacman -S iw wpa_supplicant dialog wpa_actiond`  
 Enable wireless connection by typing the following command:  
-`# systemctl enable netctl-auto@wlp2s0.service`  
+`# systemctl enable netctl-auto@wlp#s0.service`  
 Double check pacman.conf to make sure core, extra, and community repo?s are not commented out:  
 `# nano /etc/pacman.conf`  
 Set password for root by typing the following command:  
