@@ -1,9 +1,35 @@
 # Synergy Install - LightDM
 
-## Edit hosts files on both computers (server and client)  
-(paste examples here from both crumputers)  
+## Edit host files on both computers (server and client)  
+Server host file  
+`#`  
+`# /etc/hosts: static lookup table for host names`  
+`#`  
+  
+`#<ip-address>   <hostname.domain.org>   <hostname>`  
+`127.0.0.1       localhost.localdomain   localhost`  
+`10.0.0.75       symphonic.localdomain   symphonic`  
+`::1             localhost.localdomain   localhost`  
+`10.0.0.168      giant.localdomain       giant`  
+  
+`# End of file`  
+ 
+Client host file  
+`#`  
+`# /etc/hosts: static lookup table for host names`  
+`#`  
+  
+`#<ip-address>   <hostname.domain.org>   <hostname>`  
+`127.0.0.1       localhost.localdomain   localhost`  
+`10.0.0.168      giant.localdomain       giant`  
+`::1             localhost.localdomain   localhost`  
+`10.0.0.75       symphonic.localdomain   symphonic`  
+  
+`# End of file`  
 
 ## Open port on server
+[According to Arch Wiki: Make sure the server port is not blocked. By default, synergy uses port 24800.](https://wiki.archlinux.org/index.php/Synergy)  
+Set up port-forwarding on the server computer; you should know how to do this you fuckin' lame. Set up a static IP on the server computer and then open port 24800 on that static IP.
 
 ## Test that it worked by pinging each of the crumpurters
 `ping symphonic`  
@@ -11,8 +37,26 @@
 
 ## Create config file on server
 /etc/synergy.conf  
-(paste example from wakonda)  
-
+`# sample synergy configuration file`  
+`#`  
+`# comments begin with the # character and continue to the end of`  
+`# line.  comments may appear anywhere the syntax permits.`  
+  
+`section: screens`  
+        `# three hosts named:  moe, larry, and curly`  
+        `symphonic:`  
+        `giant:`  
+`end`  
+`section: links`  
+        `symphonic:`  
+                `left = giant`  
+        `giant:`  
+                `right = symphonic`  
+`end`  
+`section: options`  
+        `screenSaverSync = true`  
+`end`  
+ 
 ## Enable and start synergys on server (I think?)  
 `# systemctl --user enable synergys`  
 `$ systemctl --user start synergys`  
