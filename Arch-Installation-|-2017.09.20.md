@@ -8,16 +8,25 @@ Verify UEFI boot mode
 `# ls /sys/firmware/efi/efivars`  
 The directory should exist and return a bunch of files  
 
-## Establish an innernette connection
-View devices  
+## Connect to the Innernette  
+Type the following command below to view devices  
 `# ip link`  
 Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'  
-*** If not hard-wired; jot down device that starts with 'w' (in this case it's 'wlp2s0') ***  
+*** If not hard-wired; jot down device that starts with 'w'; wireless devices will usually follow a naming convention of 'wlp#s0'  
+  
 Type the following command to connect to a wireless access point:  
-`# wifi-menu -o wlp2s0`  
-The system will scan for available networks and provide a menu to  select a network. Select the appropriate network, use the default name  for the new profile (automatically populated), and enter network  password when prompted.  
+`# wifi-menu -o wlp#s0`  
+  
+The system will scan for available networks and provide a menu to select a network. Select the appropriate network, use the default name for the new profile (automatically populated), and enter network password when prompted.  
+  
 Ping google to verify connection:  
 `# ping -c 3 google.com`  
+  
+Verify a configuration file was created by typing the following command:  
+`# ls /etc/netctl`  
+  
+You should 'hopefully' see a file called 'wlp#s0-WIFINETWORKNAME'; you can look at the file by typing the following command:  
+`# nano /etc/netctl/wlp#s0-WIFINETWORKNAME`  
 
 ## Update the system clock  
 `# timedatectl set-ntp true`  
@@ -98,26 +107,6 @@ Confirm formatting and swap mountpoint by typing the following command:
 Format 2nd drive partition as ext4:  
 `# mkfs.ext4 /dev/sdb1`  
 
-## Connect to the Innernette  
-Type the following command below to view devices  
-`# ip link`  
-Ethernet devices should begin with the letter 'E' and wireless devices should begin with the letter 'W'  
-*** If not hard-wired; jot down device that starts with 'w'; wireless devices will usually follow a naming convention of 'wlp#s0'  
-  
-Type the following command to connect to a wireless access point:  
-`# wifi-menu -o wlp#s0`  
-  
-The system will scan for available networks and provide a menu to select a network. Select the appropriate network, use the default name for the new profile (automatically populated), and enter network password when prompted.  
-  
-Ping google to verify connection:  
-`# ping -c 3 google.com`  
-  
-Verify a configuration file was created by typing the following command:  
-`# ls /etc/netctl`  
-  
-You should 'hopefully' see a file called 'wlp#s0-WIFINETWORKNAME'; you can look at the file by typing the following command:  
-`# nano /etc/netctl/wlp#s0-WIFINETWORKNAME` 
-
 ## Mount partitions  
 Mount the root partition by typing the following commands:  
 `# mkdir /mnt`  
@@ -190,7 +179,7 @@ If installing on a wireless connection, install iw, wpa_supplicant, and (for wif
 `# pacman -S iw wpa_supplicant dialog wpa_actiond`  
 Enable wireless connection by typing the following command:  
 `# systemctl enable netctl-auto@wlp#s0.service`  
-Double check pacman.conf to make sure core, extra, and community repo?s are not commented out:  
+Double check pacman.conf to make sure core, extra, and community repos are not commented out:  
 `# nano /etc/pacman.conf`  
 Set password for root by typing the following command:  
 `# passwd`  
