@@ -6,7 +6,7 @@ This command will force the database to sync:
 This command will update the database:  
 `$ sudo pacman -Syu`  
 Install xdg-user-dirs by typing the following command:  
-`$ sudo pacman -S xdg-user- dirs`  
+`$ sudo pacman -S xdg-user-dirs`  
 To confirm no files exist on the current system type `ls` and you won't see anything.  
 Create default home folders by running `xdg-user-dirs` by typing the following command:  
 `$ xdg-user-dirs-update`  
@@ -16,9 +16,9 @@ Install Xorg by typing the following command:
 Install XFCE by typing the following command:  
 `$ sudo pacman -S xfce4 xfce4-goodies`  
 Install LightDM Display Manager by typing the following command:  
-`$ sudo pacman -S lightdm-gtk- greeter`  
+`$ sudo pacman -S lightdm-gtk-greeter`  
 Install LightDM settings editor by typing the following command:  
-`$ sudo pacman -S lightdm-gtk- greeter-settings`  
+`$ sudo pacman -S lightdm-gtk-greeter-settings`  
 Enable LightDM automatic startup by typing the following command:  
 `$ sudo systemctl enable lightdm.service`  
 Reboot and go!  
