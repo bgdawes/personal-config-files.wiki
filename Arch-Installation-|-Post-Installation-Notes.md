@@ -1,18 +1,19 @@
-## Install X, DM, and DE
+## Install Xorg Display Server, XDG user directories, Display Manager, and Desktop Environment
 Log in as you.  
 Update system by typing the following command [pacman won't work if you don't do this]  
 This command will force the database to sync:  
 `$ sudo pacman -Syy`  
 This command will update the database:  
 `$ sudo pacman -Syu`  
-Install xdg-user-dirs by typing the following command:  
+### Install xdg-user-dirs by typing the following command:  
 `$ sudo pacman -S xdg-user-dirs`  
 To confirm no files exist on the current system type `ls` and you won't see anything.  
 Create default home folders by running `xdg-user-dirs` by typing the following command:  
 `$ xdg-user-dirs-update`  
 Type ls again to see the new folders that were created.  
-Install Xorg by typing the following command:  
+### Install Xorg by typing the following command:  
 `$ sudo pacman -S xorg xorg-server-utils xorg-xinit`  
+
 Install XFCE by typing the following command:  
 `$ sudo pacman -S xfce4 xfce4-goodies`  
 Install LightDM Display Manager by typing the following command:  
