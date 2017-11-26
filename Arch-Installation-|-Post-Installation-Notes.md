@@ -29,4 +29,9 @@ Reboot and go!
 `# timedatectl set-timezone America/Chicago`  
 ### As needed, chown additional storage drives  
 https://bbs.archlinux.org/viewtopic.php?id=23793  
-`# chown -R bgdawes:users /storage`  
+`# chown -R bgdawes:users /storage` 
+### Install 'reflector' and add pacman hooks
+Reminder to install reflector and add pacman hooks
+### Automatically recognize USB devices in Thunar
+Install these packages for XFCE, not sure if they're needed for Plasma; check to see how Dolphin behaves before installing  
+`` 
