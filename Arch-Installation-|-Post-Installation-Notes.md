@@ -32,6 +32,9 @@ https://bbs.archlinux.org/viewtopic.php?id=23793
 `# chown -R bgdawes:users /storage` 
 ### Install 'reflector' and add pacman hooks
 Reminder to install reflector and add pacman hooks
-### Automatically recognize USB devices in Thunar
+### Automatically recognize USB devices in Thunar (XFCE Only?)  
 Install these packages for XFCE, not sure if they're needed for Plasma; check to see how Dolphin behaves before installing  
-`` 
+`thunar-volman`  
+`gvfs'   
+### Audio setup
+Try installing `pulseaudio` before doing anything else
