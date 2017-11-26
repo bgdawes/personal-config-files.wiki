@@ -14,13 +14,13 @@ Type ls again to see the new folders that were created.
 ### Install Xorg by typing the following command:  
 `$ sudo pacman -S xorg`  
 The `xorg` package group should be the only package you need to install to get a working Xorg installation on the system. `xorg-xinit` is only needed if you intend to start the X server manually, without a display manager. I prefer using display managers.  
-
-Install XFCE by typing the following command:  
+### Install Desktop Environment and Display Manager
+Install DE, in this case, XFCE by typing the following command:  
 `$ sudo pacman -S xfce4 xfce4-goodies`  
-Install LightDM Display Manager by typing the following command:  
+Install DM, in this case, LightDM Display Manager by typing the following command:  
 `$ sudo pacman -S lightdm-gtk-greeter`  
 Install LightDM settings editor by typing the following command:  
 `$ sudo pacman -S lightdm-gtk-greeter-settings`  
-Enable LightDM automatic startup by typing the following command:  
+Enable DM automatic startup by typing the following command:  
 `$ sudo systemctl enable lightdm.service`  
 Reboot and go!  
