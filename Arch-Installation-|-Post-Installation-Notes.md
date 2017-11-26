@@ -38,3 +38,14 @@ Install these packages for XFCE, not sure if they're needed for Plasma; check to
 `gvfs'   
 ### Audio setup
 Try installing `pulseaudio` before doing anything else
+### Network Management  
+There are several network manager applications available to manage network connections. During the initial Arch installation you set up and enabled `netctl`. While `netctl` is a nice network manager, it uses a CLI and it's just simpler tweaking network connection settings via GUI (imho). I tried WICD but don't like it. Instead, use Gnome Network Manager.  
+## Install `networkmanager`, `network-manager-applet`, `xfce4-notifyd`  
+`# pacman -S networkmanager network-manager-applet xfce4-notifyd`  
+## Disable netctl  
+`# systemctl stop netctl-auto@wlp3s0.service`  
+`# systemctl disable netctl-auto@wlp3s0.service`  
+## Enable NetworkManager  
+`# systemctl enable NetworkManager.service`  
+`# systemctl start NetworkManager.service`  
+To switch back to netctl, simply execute the enable / disable commands above again and swap out `netctl-auto@wlp3s0.service` with `NetworkManager.service`  
