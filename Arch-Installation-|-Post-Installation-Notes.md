@@ -12,7 +12,8 @@ Create default home folders by running `xdg-user-dirs` by typing the following c
 `$ xdg-user-dirs-update`  
 Type ls again to see the new folders that were created.  
 ### Install Xorg by typing the following command:  
-`$ sudo pacman -S xorg xorg-server-utils xorg-xinit`  
+`$ sudo pacman -S xorg`  
+The `xorg` package group should be the only package you need to install to get a working Xorg installation on the system. `xorg-xinit` is only needed if you intend to start the X server manually, without a display manager. I prefer using display managers.  
 
 Install XFCE by typing the following command:  
 `$ sudo pacman -S xfce4 xfce4-goodies`  
