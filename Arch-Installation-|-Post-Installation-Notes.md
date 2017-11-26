@@ -25,8 +25,8 @@ Enable DM automatic startup by typing the following command:
 `# systemctl enable lightdm.service`  
 Reboot and go!  
 ## Other Tips  
-### Set up time
-`# timedatectl set-timezone America/Chicago`
-### As needed, chown additional storage drives
-https://bbs.archlinux.org/viewtopic.php?id=23793
-`# chown -R bgdawes:users /storage`
+### Set up time  
+`# timedatectl set-timezone America/Chicago`  
+### As needed, chown additional storage drives  
+https://bbs.archlinux.org/viewtopic.php?id=23793  
+`# chown -R bgdawes:users /storage`  
