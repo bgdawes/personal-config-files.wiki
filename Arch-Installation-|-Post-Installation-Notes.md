@@ -14,7 +14,8 @@ Type ls again to see the new folders that were created.
 ### Install Xorg by typing the following command:  
 `# pacman -S xorg`  
 The `xorg` package group should be the only package you need to install to get a working Xorg installation on the system. `xorg-xinit` is only needed if you intend to start the X server manually, without a display manager. I prefer using display managers.  
-### Install Desktop Environment and Display Manager
+
+### Install XFCE (DE) and LightDM (DM)
 Install DE, in this case, XFCE by typing the following command:  
 `# pacman -S xfce4 xfce4-goodies`  
 Install DM, in this case, LightDM Display Manager by typing the following command:  
@@ -24,6 +25,18 @@ Install LightDM settings editor by typing the following command:
 Enable DM automatic startup by typing the following command:  
 `# systemctl enable lightdm.service`  
 Reboot and go!  
+
+### Install KDE (DE) and SDDM (DM)
+Install KDE Plasma group  
+`# pacman -S plasma`  
+Install KDE Applications group  
+`# pacman -S kde-applications`  
+Install DM, in this case, SDDM by typing the following command:  
+`# pacman -S SDDM`  
+Enable DM automatic startup by typing the following command:  
+`# systemctl enable sddm.service`  
+Reboot and go! 
+
 ## Other Tips  
 ### Set up time  
 `# timedatectl set-timezone America/Chicago`  
