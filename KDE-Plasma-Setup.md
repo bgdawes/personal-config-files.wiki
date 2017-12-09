@@ -25,9 +25,7 @@ To switch back to netctl, simply execute the enable / disable commands above aga
 
 Setup static ip to match Synergy Server  
 
-Installed synergy
-
-Ran `sudo synergyc symphonic`
+Installed synergy  
 
 Edit hosts file on client  
 
