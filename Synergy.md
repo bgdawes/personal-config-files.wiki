@@ -27,6 +27,18 @@ Gateway: NULL
 
 `# End of file`  
 
+### Client `etc/hosts/`
+`#`  
+`# /etc/hosts: static lookup table for host names`  
+`#`  
+
+`#<ip-address>	<hostname.domain.org>	<hostname>`  
+`127.0.0.1	localhost.localdomain	localhost`  
+`::1		localhost.localdomain	localhost`  
+`10.20.0.75	symphonic.localdomain	symphonic`  
+
+`# End of file`  
+
 ## Autostart Synergy  
 [If you are using a display manager (GDM, SDDM, ...), or a stand-alone window manager (Openbox, ...), you could exploit its start-up script](https://wiki.archlinux.org/index.php/Synergy#Autostart)  
 `usr/share/sddm/scripts/Xsetup`  
