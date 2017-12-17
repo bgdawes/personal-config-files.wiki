@@ -1,4 +1,18 @@
-# Synergy Install - LightDM
+# Synergy Configuration - SDDM - Ethernet
+## Ethernet Server
+Setup static ip on ethernet device (make sure device is set to e* if using NetworkManager on a DE other than KDE)  
+Set manual IP address  
+Address: 10.20.0.75  
+Netmask: 255.255.255.0  
+Gateway: NULL  
+## Ethernet Client
+Setup static ip on ethernet device (make sure device is set to e* if using NetworkManager on a DE other than KDE)  
+Set manual IP address  
+Address: 10.20.0.76  
+Netmask: 255.255.255.0  
+Gateway: NULL  
+
+# Synergy Configuration - LightDM - WiFi
 
 ## Edit host files on both computers (server and client)  
 Server host file  
