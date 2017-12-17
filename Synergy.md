@@ -12,7 +12,7 @@ Address: 10.20.0.76
 Netmask: 255.255.255.0  
 Gateway: NULL  
   
-###I hit issues trying to connect devices using addresses outside of 10.xx.xx.xx  
+### I hit issues trying to connect devices using addresses outside of 10.xx.xx.xx  
 
 
 
