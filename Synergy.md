@@ -14,7 +14,18 @@ Gateway: NULL
   
 ### I hit issues trying to connect devices using addresses outside of 10.xx.xx.xx  
 
+## Edit hosts files  
+### Server `etc/hosts/`
+`#`  
+`# /etc/hosts: static lookup table for host names`  
+`#`  
 
+`#<ip-address>	<hostname.domain.org>	<hostname>`  
+`127.0.0.1	localhost.localdomain	localhost`  
+`::1		localhost.localdomain	localhost`  
+`10.20.0.76	giant.localdomain	giant`  
+
+`# End of file`  
 
 ## Autostart Synergy  
 [If you are using a display manager (GDM, SDDM, ...), or a stand-alone window manager (Openbox, ...), you could exploit its start-up script](https://wiki.archlinux.org/index.php/Synergy#Autostart)  
