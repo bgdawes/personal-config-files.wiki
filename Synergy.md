@@ -11,6 +11,15 @@ Set manual IP address
 Address: 10.20.0.76  
 Netmask: 255.255.255.0  
 Gateway: NULL  
+  
+I hit issues trying to connect devices using addresses outside of 10.xx.xx.xx  
+
+## Autostart Synergy  
+[If you are using a display manager (GDM, SDDM, ...), or a stand-alone window manager (Openbox, ...), you could exploit its start-up script](https://wiki.archlinux.org/index.php/Synergy#Autostart)  
+`usr/share/sddm/scripts/Xsetup`  
+`#!/bin/sh`  
+`# Xsetup - run as root before the login dialog appears`  
+`synergyc symphonic`  
 
 # Synergy Configuration - LightDM - WiFi
 
