@@ -29,6 +29,7 @@ Write the file
 Add this line to the bottom of the file  
 `Include = /etc/pacman.d/aurpkgs`  
   
-Create the repository root and database:  
+### Create the repository root and database  
 `$ sudo install -d /var/cache/pacman/aurpkgs -o $USER`  
 `$ repo-add /var/cache/pacman/aurpkgs/aurpkgs.db.tar`  
+### Synchronize pacman
