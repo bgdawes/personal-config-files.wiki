@@ -2,6 +2,7 @@ aurutils is the AUR helper to use. As expected, I made stupid mistakes setting t
 
 # Install aurutils from the AUR  
 Just read the wiki and make the package you idiot  
+Install `devtools` and `vifm`  
 
 # Create the file /etc/pacman.d/aurpkgs  
 Create the file  
@@ -39,6 +40,7 @@ Add this line to the bottom of the file
 # Install AUR package
 ## Build foo and its dependencies in an nspawn container  
 `aursync -c foo`  
+TIP: to quit vifm, type `:q`
 ## Synchronize pacman  
 `sudo pacman -Syu`  
 ## Install package
