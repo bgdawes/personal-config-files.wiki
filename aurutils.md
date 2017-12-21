@@ -45,3 +45,12 @@ TIP: to quit vifm, type `:q`
 `sudo pacman -Syu`  
 ## Install package
 `sudo pacman -S foo`
+
+# Update AUR packages
+`aursync -u`
+
+# Migrate existing AUR packages
+Find the package tar.xz file  
+`~/builds/aurutils/aurutils-1.5.3-5-any.pkg.tar.xz`  
+Add the package file to the AUR local repository  
+`repo-add /var/cache/pacman/aurpkgs/aurpkgs.db.tar ~/builds/aurutils/aurutils-1.5.3-5-any.pkg.tar.xz`  
