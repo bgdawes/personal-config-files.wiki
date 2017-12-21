@@ -32,4 +32,14 @@ Add this line to the bottom of the file
 ### Create the repository root and database  
 `$ sudo install -d /var/cache/pacman/aurpkgs -o $USER`  
 `$ repo-add /var/cache/pacman/aurpkgs/aurpkgs.db.tar`  
-### Synchronize pacman
+
+### Synchronize pacman  
+`sudo pacman -Syu`  
+
+### Install AUR package
+## Build foo and its dependencies in an nspawn container  
+`aursync -c foo`  
+## Synchronize pacman  
+`sudo pacman -Syu`  
+## Install package
+`sudo pacman -S foo`
