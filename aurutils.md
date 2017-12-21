@@ -25,9 +25,9 @@ Just read the wiki and make the package you idiot
 
 
 ### Update /etc/pacman.conf
-Add this line to the bottom of the file
+Add this line to the bottom of the file  
 `Include = /etc/pacman.d/aurpkgs`  
-
+  
 Create the repository root and database:  
 `$ sudo install -d /var/cache/pacman/aurpkgs -o $USER`  
 `$ repo-add /var/cache/pacman/aurpkgs/aurpkgs.db.tar`  
