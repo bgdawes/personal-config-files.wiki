@@ -1,6 +1,6 @@
 aurutils is the AUR helper to use. As expected, I made stupid mistakes setting this up. I eventually got things working by doing this:  
 
-### Install aurutils from the AUR  
+# Install aurutils from the AUR  
 Just read the wiki and make the package you idiot  
 
 ### Create the file /etc/pacman.d/aurpkgs  
