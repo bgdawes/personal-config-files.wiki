@@ -3,7 +3,7 @@ aurutils is the AUR helper to use. As expected, I made stupid mistakes setting t
 # Install aurutils from the AUR  
 Just read the wiki and make the package you idiot  
 
-### Create the file /etc/pacman.d/aurpkgs  
+# Create the file /etc/pacman.d/aurpkgs  
 Create the file  
 `sudo touch /etc/pacman.d/aurpkgs`  
 Write the file  
@@ -25,18 +25,18 @@ Write the file
 `Server = file:///var/cache/pacman/aurpkgs`  
 
 
-### Update /etc/pacman.conf
+# Update /etc/pacman.conf
 Add this line to the bottom of the file  
 `Include = /etc/pacman.d/aurpkgs`  
   
-### Create the repository root and database  
+# Create the repository root and database  
 `$ sudo install -d /var/cache/pacman/aurpkgs -o $USER`  
 `$ repo-add /var/cache/pacman/aurpkgs/aurpkgs.db.tar`  
 
-### Synchronize pacman  
+# Synchronize pacman  
 `sudo pacman -Syu`  
 
-### Install AUR package
+# Install AUR package
 ## Build foo and its dependencies in an nspawn container  
 `aursync -c foo`  
 ## Synchronize pacman  
