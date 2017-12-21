@@ -4,8 +4,9 @@ aurutils is the AUR helper to use. As expected, I made stupid mistakes setting t
 Just read the wiki and make the package you idiot  
 
 ### Create the file /etc/pacman.d/aurpkgs  
+Create the file  
 `sudo touch /etc/pacman.d/aurpkgs`  
-  
+Write the file  
 `#`  
 `# /etc/pacman.d/aurpkgs`  
 `#`  
