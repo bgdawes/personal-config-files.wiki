@@ -8,7 +8,7 @@ Copy the skeleton configuration file to your home directory
 **It's important to not copy this file via SUDO**
 
 ## Emulator Cores  
-By default RetroArch will attempt to find cores in /usr/lib/libretro/. Cores downloaded using the built-in Online Updater will fail to save unless retroarch is run as root (not recommended, as it may overwrite cores installed by pacman), since the user does not have permission to modify this directory. To use cores from the Online Updater, edit these lines:  
+By default RetroArch will attempt to find cores in `/usr/lib/libretro/`. Cores downloaded using the built-in Online Updater will fail to save unless retroarch is run as root (not recommended, as it may overwrite cores installed by pacman), since the user does not have permission to modify this directory. To use cores from the Online Updater, edit these lines:  
 `~/.config/retroarch/retroarch.cfg`  
 `libretro_directory = "~/.config/retroarch/cores"`  
 `libretro_info_path = "~/.config/retroarch/cores/info"`  
