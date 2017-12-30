@@ -12,7 +12,16 @@ By default RetroArch will attempt to find cores in `/usr/lib/libretro/`. Cores d
 `~/.config/retroarch/retroarch.cfg`  
 `libretro_directory = "~/.config/retroarch/cores"`  
 `libretro_info_path = "~/.config/retroarch/cores/info"`  
-
+^^^ This doesn't work!!! ^^^  
+Old notes:  
+-RetroArch comes pre-installed with several emulator cores. Downloading additional cores is a little confusing. You can download cores from the Arch Repo's and you can also download cores directly within RetroArch. I didn't have any luck following the ArchWiki  
+  
+-sudo chown xfcebspwm /usr/lib/libretro  
+-sudo chown xfcebspwm /usr/share/libretro/info  
+-sudo chown xfcebspwm /usr/share/retroarch/assets  
+-sudo chown xfcebspwm /usr/share/libretro/shaders  
+-sudo chown xfcebspwm /usr/share/retroarch/autoconfig  
+  
 ## UI Navigation  
 Use arrow keys to navigate RetroArch UI  
 Hit 'Enter' to select a menu  
