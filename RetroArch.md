@@ -22,11 +22,15 @@ Navigate to 'Load Core'
 Select 'Download Core'    
 Select core to download      
 
-## Scan rom-set to create a playlist for downloaded cores   
+## Scan rom-set to create a playlist for downloaded cores and update thumbnails    
 Navigate to 'Import Content'    
 Select 'Scan Directory'    
 Navigate to directory containing roms    
 Scan directory    
+Navigate to 'Online Updater'    
+Select 'Thumbnails Updater'    
+Select system    
+Have fun!    
   
 ## UI Navigation  
 Use arrow keys to navigate RetroArch UI  
