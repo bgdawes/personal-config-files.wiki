@@ -16,8 +16,11 @@ By default RetroArch will attempt to find cores in /usr/lib/libretro/. Cores dow
 `menu_show_core_updater = "true"`    
 
 ## Update databases and download cores
-Navigate to the online updater:    
-![Online Updater](https://imgur.com/a/j22VZ)    
+Navigate to the online updater    
+Select 'Update Databases'    
+Navigate to 'Load Core'    
+Select 'Download Core'    
+Select needed cores
   
 ## UI Navigation  
 Use arrow keys to navigate RetroArch UI  
