@@ -37,4 +37,7 @@ Have fun!
 Use arrow keys to navigate RetroArch UI    
 Hit 'Enter' to select a menu    
 Hit 'Backspace' to exit out of a selected menu    
-Reference: <https://buildbot.libretro.com/.docs/guides/windows/#basic-navigation>    
+Reference (I know this is for windows, however, the hotkeys also apply to Linux: <https://buildbot.libretro.com/.docs/guides/windows/#basic-navigation>    
+### Deleting playlists
+If you ever need to delete a playlist, simply delete the file in the playlist folder on your home directory:    
+`~/.config/retroarch/playlists/`    
