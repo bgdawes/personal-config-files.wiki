@@ -23,9 +23,9 @@ Select 'Download Core'
 Select core to download      
 
 ## Scan rom-set to create a playlist for downloaded cores   
-Navigate to 'Import Content'
+Navigate to 'Import Content'    
 Select 'Scan Directory'    
-Navigate to directory containing roms
+Navigate to directory containing roms    
 Scan directory    
   
 ## UI Navigation  
