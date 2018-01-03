@@ -1,11 +1,11 @@
-## Install RetroArch and XMB menu assets
-`sudo pacman -S retroarch retroarch-assets-xmb`  
+## Install RetroArch, XMB menu assets, and Libretro core info files    
+`# pacman -S retroarch retroarch-assets-xmb libretro-core-info`  
 
 ## Setup Config. Files  
 RetroArch provides a very well commented skeleton configuration file located at /etc/retroarch.cfg.  
 Copy the skeleton configuration file to your home directory  
 `$ cp /etc/retroarch.cfg ~/.config/retroarch/retroarch.cfg`  
-**It's important to not copy this file via SUDO**
+**It's important to not copy this file via SUDO**    
 
 ## Emulator Cores  
 By default RetroArch will attempt to find cores in `/usr/lib/libretro/`. Cores downloaded using the built-in Online Updater will fail to save unless retroarch is run as root (not recommended, as it may overwrite cores installed by pacman), since the user does not have permission to modify this directory. To use cores from the Online Updater, edit these lines:  
