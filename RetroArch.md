@@ -1,7 +1,7 @@
 ## Install RetroArch, XMB menu assets, and Libretro core info files    
 `# pacman -S retroarch retroarch-assets-xmb libretro-core-info`  
 
-## Copy config. files and initialize retroarch folder in home directory  
+## Copy config. files and initialize RetroArch folder in home directory  
 RetroArch provides a very well commented skeleton configuration file located at /etc/retroarch.cfg.  
 Copy the skeleton configuration file to your home directory:  
 `$ cp /etc/retroarch.cfg ~/.config/retroarch/retroarch.cfg`  
