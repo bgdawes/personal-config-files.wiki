@@ -20,7 +20,7 @@ Navigate to 'Online Updater'
 Select 'Update Databases'    
 Navigate to 'Load Core'    
 Select 'Download Core'    
-Select core to download        
+Select core to download      
 
 ## Scan rom-set to create a playlist for downloaded cores   
 Navigate to 'Import Content'
