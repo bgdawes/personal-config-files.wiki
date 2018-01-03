@@ -15,20 +15,9 @@ By default RetroArch will attempt to find cores in /usr/lib/libretro/. Cores dow
 `libretro_directory = "~/.config/retroarch/cores"`    
 `menu_show_core_updater = "true"`    
 
-## Emulator Cores  
-By default RetroArch will attempt to find cores in `/usr/lib/libretro/`. Cores downloaded using the built-in Online Updater will fail to save unless retroarch is run as root (not recommended, as it may overwrite cores installed by pacman), since the user does not have permission to modify this directory. To use cores from the Online Updater, edit these lines:  
-`~/.config/retroarch/retroarch.cfg`  
-`libretro_directory = "~/.config/retroarch/cores"`  
-`libretro_info_path = "~/.config/retroarch/cores/info"`  
-^^^ This doesn't work!!! ^^^  
-Old notes:  
--RetroArch comes pre-installed with several emulator cores. Downloading additional cores is a little confusing. You can download cores from the Arch Repo's and you can also download cores directly within RetroArch. I didn't have any luck following the ArchWiki  
-  
--sudo chown xfcebspwm /usr/lib/libretro  
--sudo chown xfcebspwm /usr/share/libretro/info  
--sudo chown xfcebspwm /usr/share/retroarch/assets  
--sudo chown xfcebspwm /usr/share/libretro/shaders  
--sudo chown xfcebspwm /usr/share/retroarch/autoconfig  
+## Update databases and download cores
+Navigate to the online updater:    
+![](https://imgur.com/a/j22VZ)
   
 ## UI Navigation  
 Use arrow keys to navigate RetroArch UI  
