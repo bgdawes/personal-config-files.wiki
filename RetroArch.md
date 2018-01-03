@@ -32,9 +32,9 @@ Select 'Thumbnails Updater'
 Select system    
 Have fun!    
   
-## UI Navigation  
-Use arrow keys to navigate RetroArch UI  
-Hit 'Enter' to select a menu  
-Hit 'Backspace' to exit out of a selected menu (the button to the left of the Insert key you idiot)  
-
-Reference: <https://www.libretro.com/index.php/getting-started-with-retroarch/>
+## Notes    
+### UI Navigation    
+Use arrow keys to navigate RetroArch UI    
+Hit 'Enter' to select a menu    
+Hit 'Backspace' to exit out of a selected menu    
+Reference: <https://buildbot.libretro.com/.docs/guides/windows/#basic-navigation>    
