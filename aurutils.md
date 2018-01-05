@@ -56,7 +56,7 @@ Confirm the package is no longer installed
 `# pacman -Sl aurpkgs`    
 ## Once the package is no longer installed, remove the package from the repository    
 `repo-remove /var/cache/pacman/aurpkgs/aurpkgs.db.tar foo`    
-Refresh package databases
+Refresh package databases    
 `sudo pacman -Syu`    
 AUR package removed!    
 
