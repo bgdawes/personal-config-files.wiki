@@ -10,10 +10,8 @@
 
 [reddit post](https://www.reddit.com/r/archlinux/comments/6ip8k6/newbie_trying_to_figure_out_aur_constantly/)
 
-`==> Verifying source file signatures with gpg...`
-
-`libidn-1.33.tar.gz ... FAILED (unknown public key 860B7FBB32F8119D)`
-
-`==> ERROR: One or more PGP signatures could not be verified!`
+`==> Verifying source file signatures with gpg...    
+libidn-1.33.tar.gz ... FAILED (unknown public key 860B7FBB32F8119D)    
+==> ERROR: One or more PGP signatures could not be verified!'
 
 
