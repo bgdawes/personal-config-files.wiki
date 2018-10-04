@@ -6,7 +6,7 @@
 
 # PGP
 ## Add PGP signatures
-> copy the id from the error code and type the following command: gpg --search-keys (ID)
+> What i usually do is take the line from the error and do gpg --search-keys (ID) gpg then invites me to add it
 
 [reddit post](https://www.reddit.com/r/archlinux/comments/6ip8k6/newbie_trying_to_figure_out_aur_constantly/)
 
