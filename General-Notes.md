@@ -13,5 +13,6 @@
 `==> Verifying source file signatures with gpg...`    
 `libidn-1.33.tar.gz ... FAILED (unknown public key 860B7FBB32F8119D)`    
 `==> ERROR: One or more PGP signatures could not be verified!`    
+`gpg --search-keys 860B7FBB32F8119D`    
 
 
