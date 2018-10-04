@@ -15,4 +15,4 @@
 `==> ERROR: One or more PGP signatures could not be verified!`    
 `gpg --search-keys 860B7FBB32F8119D`    
 
-
+Enter number. Done!
