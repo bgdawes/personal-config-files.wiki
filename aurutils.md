@@ -66,3 +66,6 @@ Find the package tar.xz file
 `~/builds/aurutils/aurutils-1.5.3-5-any.pkg.tar.xz`  
 Add the package file to the AUR local repository  
 `repo-add /var/cache/pacman/aurpkgs/aurpkgs.db.tar ~/builds/aurutils/aurutils-1.5.3-5-any.pkg.tar.xz`  
+
+# Query explicitly installed AUR packages
+`# pacman -Sl repo aurpkgs`
