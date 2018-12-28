@@ -1,6 +1,6 @@
 # bspwm
 ## Find application name
-> `$ xprop | grep WM_CLASS` 
+`$ xprop | grep WM_CLASS`    
 Enter the last string after "WM_CLASS(STRING)" for the corresponding application in the bspc rule.
 
 [reddit post](https://www.reddit.com/r/bspwm/comments/6sqw66/case_sensitivity_bspwmrc_and_sxhkdrc/)
