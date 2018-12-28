@@ -3,7 +3,7 @@
 `$ xprop | grep WM_CLASS`    
 Enter the last string after "WM_CLASS(STRING)" for the corresponding application in the bspc rule.
 
-[reddit post](https://www.reddit.com/r/bspwm/comments/6sqw66/case_sensitivity_bspwmrc_and_sxhkdrc/)
+[reddit post](https://www.reddit.com/r/bspwm/comments/6sqw66/case_sensitivity_bspwmrc_and_sxhkdrc/)    
 [arch wiki](https://wiki.archlinux.org/index.php/Bspwm)
 
 # PGP
